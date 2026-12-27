@@ -34,7 +34,7 @@ I'm a **Full-Stack Web Developer** from **Indore, India**, passionate about buil
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- Apna LinkedIn URL neeche replace karein -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/lokendra-jatav" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -53,7 +53,7 @@ I'm a **Full-Stack Web Developer** from **Indore, India**, passionate about buil
 
   - **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js, Tailwind CSS
   - **Backend:** Node.js, Express.js, RESTful APIs
-  - **Database:** MongoDB
+  - **Database:** MongoDB, PostgreSQL, Redis
   - **DevOps & Tools:** Git, GitHub, Linux Server Administration, VS Code, Postman
 </details>
 
@@ -63,9 +63,9 @@ I'm a **Full-Stack Web Developer** from **Indore, India**, passionate about buil
 
 | Project | Tech Stack | Description | Repository |
 | :--- | :--- | :--- | :--- |
-| **Idiaone-event** | TypeScript | Modern event management web application | [View Code](https://github.com/lokendrajatav1/Idiaone-event) |
-| **management-system** | JavaScript | Full-stack management system with clean workflow | [View Code](https://github.com/lokendrajatav1/management-system) |
-| **codeverse** | JavaScript | Developer-focused web project | [View Code](https://github.com/lokendrajatav1/codeverse) |
+| **India B2B Connect** | TypeScript | Modern event management web application | [View](https://indiab2bconnect.com/) |
+| **Shreemsetu** | TypeScript | Full-stack management system with clean workflow | [View](https://shreemsetu.com/) |
+| **Liqulofipvtltd** | TypeScript | Developer-focused web project | [View](https://liqulofipvtltd.in/) |
 
 ---
 
